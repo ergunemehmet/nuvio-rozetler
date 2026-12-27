@@ -1,20 +1,12 @@
-# Nuvio Rozetler (Renkli)
+# Nuvio Rozetler
 
-Nuvio kaynak listesi için Türkçe rozet seti: 35 rozet, her bilgi türünün kendi rengi var.
+Nuvio kaynak listesi için Türkçe rozet setleri.
 
-| Renk | Bilgi |
-|---|---|
-| Beyaz, bayraklı | Türkçe ses, Türkçe altyazı |
-| Sarı | Çözünürlük |
-| Mor | HDR, Dolby Vision, IMAX, 3D |
-| Mavi | Ses türü ve hoparlör sayısı |
-| Yeşil | Kaynak (Blu-ray, WEB-DL…) |
-| Gri | Görüntü kodlaması |
-| Kırmızı | Sinema çekimi uyarısı |
+- `cam.json`: cam görünümlü, logolu set (27 rozet). Önde bayraklı "Türkçe ses" ve "Altyazı" rozetleri durur.
+- `rozetler.json`: renkli, yazılı set (35 rozet).
 
-- `rozetler.json`: Nuvio'ya eklenecek rozet paketi
-- `gorseller/`: rozet görselleri
+Cam setteki logolar bu depoda bulunmaz; [Elite-Badges](https://github.com/leonevz/Elite-Badges) paketindeki görsellere bağlanır. Türkçe rozetler `cam/`, renkli setin görselleri `gorseller/` klasöründedir.
 
-Kurallar, "Ses:", "Görüntü:", "Boyut:" gibi Türkçe etiketler içeren bir kaynak satırına göre yazıldı; başka satır biçimlerinde rozetler görünmeyebilir.
+Kurallar, "Dil:", "Ses:", "Görüntü:", "Boyut:" gibi Türkçe etiketler içeren bir kaynak satırına göre yazıldı; başka satır biçimlerinde bazı rozetler görünmeyebilir.
 
-Marka ve biçim adları ilgili sahiplerine aittir; yalnız bilgi amacıyla yazı olarak kullanıldı.
+Marka ve biçim adları ile logolar ilgili sahiplerine aittir.
